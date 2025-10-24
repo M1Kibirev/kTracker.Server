@@ -1,0 +1,2 @@
+2025-05-28 00:00:23.111 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-28 00:05:23.078 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники

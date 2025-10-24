@@ -1,0 +1,219 @@
+2025-05-27 22:45:07.325 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-05-27 22:45:07.333 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-05-27 22:45:07.334 +09:00 [INF] | Program.cs                | Инициализация: TokenService              |
+2025-05-27 22:45:07.334 +09:00 [INF] | Program.cs                | Инициализация: HashService               |
+2025-05-27 22:45:07.409 +09:00 [INF] | Program.cs                | Инициализация: JwtAuthentication         |
+2025-05-27 22:45:45.810 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 22:45:46.012 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 22:45:46.233 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:45:46.346 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:45:46.435 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:45:46.495 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:46:46.213 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:47:11.407 +09:00 [INF] | AuthController.cs         | POST api/auth/register/employee          | Попытка регистрации сотрудника
+2025-05-27 22:47:11.576 +09:00 [INF] | AuthController.cs         | POST api/auth/register/employee          | Сотрудник успешно зарегистрирован
+2025-05-27 22:47:11.592 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:47:11.602 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:47:11.614 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:47:11.619 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:47:46.229 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:48:28.106 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 22:48:28.181 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 22:48:28.202 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 22:48:46.211 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:49:16.707 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:16.707 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:16.707 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:16.707 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:16.708 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:16.708 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:16.901 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:16.956 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:16.959 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:16.960 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:16.960 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:16.978 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:16.988 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:16.989 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:16.989 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:16.990 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:16.990 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:16.996 +09:00 [WRN] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена не найдена
+2025-05-27 22:49:17.037 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/logout                   | Пользователь успешно вышел из системы
+2025-05-27 22:49:46.227 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:49:49.284 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts                  | Смена успешно создана
+2025-05-27 22:49:49.294 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:49:49.300 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:49:49.310 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:49:49.317 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:49:55.082 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:55.082 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:55.082 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:55.082 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:55.082 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:55.082 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 22:49:55.193 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:55.201 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:55.203 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:55.210 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:55.233 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:55.233 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:55.233 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:55.252 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:55.253 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:55.253 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 22:49:55.267 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:49:55.267 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-27 22:50:09.277 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:50:09.284 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:50:09.290 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:50:09.295 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:50:09.836 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:50:09.843 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:50:09.854 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:50:09.859 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:50:46.211 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:51:40.088 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:51:40.102 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:51:40.114 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:51:40.119 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:51:40.748 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:51:40.754 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:51:40.760 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:51:40.764 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:51:46.213 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:52:36.650 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 22:52:36.661 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 22:52:36.671 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 22:52:36.675 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 22:52:46.207 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:53:28.254 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 22:53:28.332 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 22:53:28.357 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 22:53:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:54:19.759 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 22:54:19.818 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 22:54:22.607 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 22:54:46.225 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:54:55.919 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 22:54:55.977 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 22:54:58.088 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 22:55:46.202 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:56:46.219 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:57:46.214 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:58:46.213 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 22:59:46.222 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:00:46.210 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:01:46.226 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:02:10.355 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:02:10.456 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:02:10.474 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:02:20.522 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:02:20.579 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:02:27.066 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:02:46.205 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:03:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:04:46.212 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:05:46.203 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:06:05.569 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:06:05.633 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:06:12.167 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:06:46.205 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:07:46.220 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:08:19.380 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:08:19.476 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:08:19.494 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:08:46.220 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:09:07.715 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:09:07.773 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:09:07.791 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:09:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:10:46.220 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:11:46.210 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:12:30.790 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 23:12:30.805 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 23:12:30.817 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 23:12:30.821 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 23:12:31.337 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 23:12:31.344 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 23:12:31.352 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 23:12:31.356 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 23:12:46.209 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:13:46.208 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:14:07.892 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:14:46.205 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:15:46.204 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:15:46.662 +09:00 [INF] | ManagerController.cs      | DELETE api/manager/employees/7           | Сотрудник успешно удалён
+2025-05-27 23:15:46.672 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 23:15:46.676 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 23:15:46.682 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 23:15:46.686 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 23:16:10.518 +09:00 [INF] | AuthController.cs         | POST api/auth/register/employee          | Попытка регистрации сотрудника
+2025-05-27 23:16:10.560 +09:00 [INF] | AuthController.cs         | POST api/auth/register/employee          | Сотрудник успешно зарегистрирован
+2025-05-27 23:16:10.569 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 23:16:10.575 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 23:16:10.614 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 23:16:10.619 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 23:16:17.550 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 23:16:17.556 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 23:16:17.561 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 23:16:17.565 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 23:16:26.413 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:16:26.477 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:16:26.495 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:16:46.217 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:17:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:18:46.206 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:19:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:19:59.110 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:19:59.206 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:19:59.224 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:20:13.426 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:20:13.483 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:20:13.502 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:20:22.948 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:20:23.007 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:20:23.026 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:20:46.204 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:21:46.205 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:22:46.204 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:23:46.221 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:24:07.450 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 23:24:07.515 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 23:24:46.202 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:25:23.201 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:25:46.225 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:26:46.203 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:27:46.219 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:28:46.204 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:29:46.217 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:30:23.040 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:30:46.209 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:31:42.343 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-27 23:31:42.560 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-27 23:31:46.207 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:32:46.201 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:33:46.209 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:34:46.205 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:35:23.046 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:35:46.223 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:36:46.209 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:37:46.226 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:38:46.224 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:39:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:40:23.092 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:40:46.217 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:41:46.215 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:42:46.221 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:43:46.213 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:44:46.226 +09:00 [INF] | AuthController.cs         | GET api/auth/me/validate                 | Проверка валидности токена
+2025-05-27 23:45:23.104 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:50:23.110 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-27 23:52:41.322 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-27 23:53:05.503 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-27 23:53:05.559 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-27 23:53:05.732 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Поиск сотрудников
+2025-05-27 23:53:05.739 +09:00 [INF] | ManagerController.cs      | POST api/manager/employees/search        | Успешный поиск сотрудников
+2025-05-27 23:53:05.936 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Поиск смен
+2025-05-27 23:53:05.940 +09:00 [INF] | ShiftController.cs        | POST api/manager/shifts/search           | Успешный поиск смен
+2025-05-27 23:55:23.055 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники

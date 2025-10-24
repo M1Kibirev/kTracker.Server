@@ -1,0 +1,10 @@
+2025-05-30 11:16:52.835 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-05-30 11:16:52.841 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-05-30 11:16:52.841 +09:00 [INF] | Program.cs                | Инициализация: TokenService              |
+2025-05-30 11:16:52.841 +09:00 [INF] | Program.cs                | Инициализация: HashService               |
+2025-05-30 11:16:52.854 +09:00 [INF] | Program.cs                | Инициализация: JwtAuthentication         |
+2025-05-30 11:18:30.127 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-05-30 11:18:30.133 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-05-30 11:18:30.133 +09:00 [INF] | Program.cs                | Инициализация: TokenService              |
+2025-05-30 11:18:30.133 +09:00 [INF] | Program.cs                | Инициализация: HashService               |
+2025-05-30 11:18:30.145 +09:00 [INF] | Program.cs                | Инициализация: JwtAuthentication         |

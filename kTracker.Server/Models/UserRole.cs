@@ -1,0 +1,12 @@
+﻿namespace kTracker.Server.Models
+{
+    /// <summary>
+    /// Определяет роли пользователей.
+    /// </summary>
+    public enum UserRole
+    {
+        Admin = 0,
+        Manager = 1,
+        Employee = 2
+    }
+}

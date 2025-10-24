@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "cCgwa8AorXDjUgAoIpmgUxaReH7FuYzJ2fXznm8nRHk=",
+  "Source": "kTracker.Server",
+  "BasePath": "_content/kTracker.Server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

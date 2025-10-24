@@ -1,0 +1,175 @@
+2025-05-25 00:00:18.461 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:00:58.765 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:01:22.842 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:03:48.041 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:04:25.383 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:05:08.747 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:05:59.211 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:06:18.593 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:06:22.837 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:10:08.265 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:10:35.665 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:10:59.488 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:11:22.848 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:11:34.137 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:13:13.916 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:15:08.667 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:15:50.914 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:15:59.887 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/token                    | Токены успешно обновлены
+2025-05-25 00:15:59.893 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:16:22.842 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:17:59.400 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/token                    | Токены успешно обновлены
+2025-05-25 00:17:59.407 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:18:44.248 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/token                    | Токены успешно обновлены
+2025-05-25 00:18:44.259 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:20:51.221 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/token                    | Токены успешно обновлены
+2025-05-25 00:20:51.227 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:21:22.856 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:21:44.048 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/token                    | Токены успешно обновлены
+2025-05-25 00:21:44.055 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:21:55.170 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:22:59.636 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:23:44.541 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:25:51.585 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:26:22.856 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-25 00:26:22.917 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-25 00:26:22.923 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:26:49.346 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:26:55.501 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:27:59.941 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:28:44.975 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:30:51.714 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:31:22.877 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:31:55.860 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:33:39.572 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:33:45.143 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:35:00.246 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:36:22.860 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:36:47.180 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:36:56.303 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:38:45.496 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:39:04.899 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:40:15.594 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:41:22.833 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:41:47.531 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:43:46.495 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:44:05.140 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:44:50.814 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:45:15.913 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:46:22.836 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:47:47.762 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:48:46.646 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:49:05.599 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:50:10.973 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:51:06.206 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:51:22.833 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:52:47.980 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:54:31.949 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:54:56.080 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:56:06.716 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:56:22.831 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 00:57:11.204 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:57:48.233 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 00:59:32.315 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:00:16.364 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:01:22.845 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 01:01:47.180 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:02:11.615 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:03:43.452 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:05:32.671 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:06:22.848 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 01:06:46.741 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:06:57.433 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:07:11.786 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:08:43.769 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:10:37.973 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:11:22.848 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 01:11:57.715 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:12:12.078 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:12:16.978 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:15:24.199 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:16:22.893 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 01:16:23.389 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/token                    | Токены успешно обновлены
+2025-05-25 01:16:23.398 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:16:57.841 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:17:12.447 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:17:17.443 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/location                | Местоположение обновлено
+2025-05-25 01:17:42.896 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/logout                   | Пользователь успешно вышел из системы
+2025-05-25 01:17:42.928 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/logout                   | Пользователь успешно вышел из системы
+2025-05-25 01:17:42.956 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/logout                   | Пользователь успешно вышел из системы
+2025-05-25 01:17:42.957 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/logout                   | Пользователь успешно вышел из системы
+2025-05-25 01:17:43.008 +09:00 [INF] | AuthController.cs         | PUT api/auth/me/logout                   | Пользователь успешно вышел из системы
+2025-05-25 12:03:03.832 +09:00 [INF] | Program.cs                | Инициализация: LoggerService             |
+2025-05-25 12:03:03.841 +09:00 [INF] | Program.cs                | Инициализация: PostgreSql                |
+2025-05-25 12:03:03.842 +09:00 [INF] | Program.cs                | Инициализация: TokenService              |
+2025-05-25 12:03:03.842 +09:00 [INF] | Program.cs                | Инициализация: HashService               |
+2025-05-25 12:03:03.913 +09:00 [INF] | Program.cs                | Инициализация: JwtAuthentication         |
+2025-05-25 12:03:39.375 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-25 12:03:39.566 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-25 12:03:39.693 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:08:39.672 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:13:39.618 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:18:39.667 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:23:39.622 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:28:39.662 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:33:39.628 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:38:39.654 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:43:39.623 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:48:39.655 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:53:39.609 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 12:58:39.690 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:03:39.649 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-25 13:03:39.700 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-25 13:03:39.707 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:08:39.701 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:13:39.621 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:18:39.666 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:23:39.631 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:28:39.676 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:33:39.628 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:33:39.660 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-25 13:33:39.660 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-25 13:33:39.660 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-25 13:33:39.660 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-25 13:33:39.660 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Попытка входа сотрудника
+2025-05-25 13:33:40.090 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-25 13:33:40.090 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-25 13:33:40.090 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-25 13:33:40.090 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-25 13:33:40.090 +09:00 [INF] | AuthController.cs         | POST api/auth/login/employee             | Успешный вход сотрудника
+2025-05-25 13:33:40.210 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-25 13:33:40.211 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-25 13:33:40.212 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-25 13:33:40.212 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-25 13:33:40.212 +09:00 [INF] | EmployeeController.cs     | PUT api/employee/next-shift              | Следующая смена успешно получена
+2025-05-25 13:38:39.625 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:43:39.656 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:48:39.624 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:53:39.768 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 13:58:39.620 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:03:39.778 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-25 14:03:39.866 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-25 14:03:39.873 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:08:39.630 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:13:39.673 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:18:39.613 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:23:39.666 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:28:39.619 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:33:39.671 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:38:39.633 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:43:39.661 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:48:39.626 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:53:39.665 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 14:58:39.618 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:03:39.668 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Попытка входа пользователя
+2025-05-25 15:03:39.881 +09:00 [INF] | AuthController.cs         | POST api/auth/login/user                 | Успешный вход пользователя
+2025-05-25 15:03:39.888 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:08:39.648 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:13:39.656 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:18:39.625 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:23:39.667 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:28:39.620 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:33:39.659 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:38:39.629 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:43:39.774 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
+2025-05-25 15:48:39.617 +09:00 [INF] | ManagerController.cs      | GET api/manager/employees                | Успешно получены все сотрудники
