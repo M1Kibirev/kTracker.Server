@@ -261,6 +261,10 @@ paket-files/
 .idea/
 *.sln.iml
 
+# Remove appsettings
+appsettings.json
+appsettings.*.json
+
 # CodeRush
 .cr/
 
